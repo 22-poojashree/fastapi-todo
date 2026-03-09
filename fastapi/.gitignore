@@ -1,3 +1,10 @@
-fastapi
-__pycache__
+fastapi/
+env/
+bin/
+include/
+lib/
+lib64/
+pyvenv.cfg
+__pycache__/
+*.pyc
 .env
